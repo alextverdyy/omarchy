@@ -1,0 +1,104 @@
+# see https://github.com/eza-community/eza-themes/blob/main/themes/catppuccin.yml
+
+colourful: true
+
+filekinds:
+  normal: {foreground: "#c1c1c1"}
+  directory: {foreground: "#888888"}
+  symlink: {foreground: "#aaaaaa"}
+  pipe: {foreground: "#333333"}
+  block_device: {foreground: "#8c7f70"}
+  char_device: {foreground: "#8c7f70"}
+  socket: {foreground: "#222222"}
+  special: {foreground: "#999999"}
+  executable: {foreground: "#9b8d7f"}
+  mount_point: {foreground: "#aaaaaa"}
+
+perms:
+  user_read: {foreground: "#c1c1c1"}
+  user_write: {foreground: "#8c7f70"}
+  user_execute_file: {foreground: "#9b8d7f"}
+  user_execute_other: {foreground: "#9b8d7f"}
+  group_read: {foreground: "#c1c1c1"}
+  group_write: {foreground: "#8c7f70"}
+  group_execute: {foreground: "#9b8d7f"}
+  other_read: {foreground: "#999999"}
+  other_write: {foreground: "#8c7f70"}
+  other_execute: {foreground: "#9b8d7f"}
+  special_user_file: {foreground: "#999999"}
+  special_other: {foreground: "#222222"}
+  attribute: {foreground: "#999999"}
+
+size:
+  major: {foreground: "#999999"}
+  minor: {foreground: "#aaaaaa"}
+  number_byte: {foreground: "#c1c1c1"}
+  number_kilo: {foreground: "#c1c1c1"}
+  number_mega: {foreground: "#888888"}
+  number_giga: {foreground: "#999999"}
+  number_huge: {foreground: "#999999"}
+  unit_byte: {foreground: "#999999"}
+  unit_kilo: {foreground: "#888888"}
+  unit_mega: {foreground: "#999999"}
+  unit_giga: {foreground: "#999999"}
+  unit_huge: {foreground: "#aaaaaa"}
+
+users:
+  user_you: {foreground: "#c1c1c1"}
+  user_root: {foreground: "#5f8787"}
+  user_other: {foreground: "#999999"}
+  group_yours: {foreground: "#c1c1c1"}
+  group_other: {foreground: "#333333"}
+  group_root: {foreground: "#5f8787"}
+
+links:
+  normal: {foreground: "#aaaaaa"}
+  multi_link_file: {foreground: "#aaaaaa"}
+
+git:
+  new: {foreground: "#9b8d7f"}
+  modified: {foreground: "#8c7f70"}
+  deleted: {foreground: "#5f8787"}
+  renamed: {foreground: "#aaaaaa"}
+  typechange: {foreground: "#999999"}
+  ignored: {foreground: "#333333"}
+  conflicted: {foreground: "#8c7f70"}
+
+git_repo:
+  branch_main: {foreground: "#c1c1c1"}
+  branch_other: {foreground: "#999999"}
+  git_clean: {foreground: "#9b8d7f"}
+  git_dirty: {foreground: "#5f8787"}
+
+security_context:
+  colon: {foreground: "#333333"}
+  user: {foreground: "#c1c1c1"}
+  role: {foreground: "#999999"}
+  typ: {foreground: "#222222"}
+  range: {foreground: "#999999"}
+
+file_type:
+  image: {foreground: "#8c7f70"}
+  video: {foreground: "#5f8787"}
+  music: {foreground: "#9b8d7f"}
+  lossless: {foreground: "#aaaaaa"}
+  crypto: {foreground: "#222222"}
+  document: {foreground: "#c1c1c1"}
+  compressed: {foreground: "#999999"}
+  temp: {foreground: "#8c7f70"}
+  compiled: {foreground: "#aaaaaa"}
+  build: {foreground: "#222222"}
+  source: {foreground: "#888888"}
+
+punctuation: {foreground: "#333333"}
+date: {foreground: "#8c7f70"}
+inode: {foreground: "#999999"}
+blocks: {foreground: "#999999"}
+header: {foreground: "#c1c1c1"}
+octal: {foreground: "#aaaaaa"}
+flags: {foreground: "#999999"}
+
+symlink_path: {foreground: "#aaaaaa"}
+control_char: {foreground: "#aaaaaa"}
+broken_symlink: {foreground: "#5f8787"}
+broken_path_overlay: {foreground: "#222222"}
